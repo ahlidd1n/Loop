@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Loop mark: open ring (a loop in progress) + amber "head" dot + focus dot.
+     All content stays inside the 66dp safe zone of the 108dp adaptive canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Open ring -->
+    <path
+        android:pathData="M60.84,35.21 A20,20 0 1 1 47.16,35.21"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Amber head of the loop -->
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M60.84,35.21 m-4.5,0 a4.5,4.5 0 1 0 9,0 a4.5,4.5 0 1 0 -9,0" />
+
+    <!-- Center focus dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,54 m-4.5,0 a4.5,4.5 0 1 0 9,0 a4.5,4.5 0 1 0 -9,0" />
+</vector>
